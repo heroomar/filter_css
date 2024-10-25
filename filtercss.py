@@ -1,6 +1,7 @@
 """
 `filtercss` lets you filter unused rules from CSS files, like <https://purgecss.com/> but in Python.
 """
+import utils.session
 from dataclasses import dataclass
 from typing import Union, List
 
